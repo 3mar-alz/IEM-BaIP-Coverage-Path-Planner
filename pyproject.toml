@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpp-planner"
+version = "1.0.0"
+description = "Coverage path planner for precision agriculture (boustrophedon routing with decomposition, turn planning, and KPI evaluation)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Omar Alzughayyar" }]
+keywords = ["coverage-path-planning", "precision-agriculture", "boustrophedon", "robotics", "path-planning"]
+
+dependencies = [
+    "numpy>=1.23",
+    "shapely>=2.0",
+    "matplotlib>=3.6",
+]
+
+[project.optional-dependencies]
+# Needed only to run the validation studies (reads shapefiles / GeoPackages).
+validation = [
+    "geopandas>=0.13",
+]
+
+[tool.setuptools]
+packages = ["planner"]

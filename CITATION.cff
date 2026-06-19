@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying bachelor's thesis."
+title: "Coverage Path Planner for Precision Agriculture"
+authors:
+  - family-names: "Alzughayyar"
+    given-names: "Omar"
+    affiliation: "University of Groningen"
+version: "1.0.0"
+date-released: "2026-06-19"
+license: "MIT"
+type: software
+references:
+  - type: thesis
+    title: "Coverage Path Planning for Precision Agriculture"
+    authors:
+      - family-names: "Alzughayyar"
+        given-names: "Omar"
+    institution:
+      name: "University of Groningen"
+    year: 2026
